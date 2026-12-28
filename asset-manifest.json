@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.1ef6f2a2.css",
+    "main.js": "/static/js/main.78e1bc5e.js",
+    "static/media/ShareTechMono-Regular.ttf": "/static/media/ShareTechMono-Regular.d753b5dc50d171ecc94b.ttf",
+    "static/media/digital-7.ttf": "/static/media/digital-7.79c8511a32aab83743b7.ttf",
+    "index.html": "/index.html",
+    "main.1ef6f2a2.css.map": "/static/css/main.1ef6f2a2.css.map",
+    "main.78e1bc5e.js.map": "/static/js/main.78e1bc5e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1ef6f2a2.css",
+    "static/js/main.78e1bc5e.js"
+  ]
+}
