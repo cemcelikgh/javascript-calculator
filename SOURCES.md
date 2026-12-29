@@ -2,7 +2,7 @@ react
 <br>react-dom
 <br>react-scripts
 <br>Jul 2024
-<br><https://17.reactjs.org/docs/create-a-new-react-app.html>
+<br><https://create-react-app.dev/docs/getting-started/>
 
 mathjs
 <br>Jul 2024

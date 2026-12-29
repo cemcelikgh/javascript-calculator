@@ -1,6 +1,8 @@
 import { evaluate } from 'mathjs';
 
-function TableBody({  inputDisplay, processDisplay, setInputDisplay, setProcessDisplay }) {
+function TableBody({
+  inputDisplay, processDisplay, setInputDisplay, setProcessDisplay
+}) {
 
   function allClear() {
     setProcessDisplay('');
@@ -102,45 +104,47 @@ function TableBody({  inputDisplay, processDisplay, setInputDisplay, setProcessD
     if (event.target.id === 'clear') {
       allClear();
     } else if (event.target.id === 'equals') {
-      calculate();
+      try {
+        calculate();
+      } catch (error) {
+        console.warn(error);
+      }
     } else {
       logInput(event.target.textContent);
     }
   }
 
-  return (
-    <>
-      <tbody onMouseUp={processInput}>
-        <tr>
-          <td id='clear' colSpan={2}>AC</td>
-          <td id='divide'>/</td>
-          <td id='multiply'>x</td>
-        </tr>
-        <tr>
-          <td id='seven'>7</td>
-          <td id='eight'>8</td>
-          <td id='nine'>9</td>
-          <td id='subtract'>-</td>
-        </tr>
-        <tr>
-          <td id='four'>4</td>
-          <td id='five'>5</td>
-          <td id='six'>6</td>
-          <td id='add'>+</td>
-        </tr>
-        <tr>
-          <td id='one'>1</td>
-          <td id='two'>2</td>
-          <td id='three'>3</td>
-          <td id='equals' rowSpan={2}>=</td>
-        </tr>
-        <tr>
-          <td id='zero' colSpan={2}>0</td>
-          <td id='decimal'>.</td>
-        </tr>
-      </tbody>
-    </>
-  );
+  return <>
+    <tbody onMouseUp={processInput}>
+      <tr>
+        <td id='clear' colSpan={2}>AC</td>
+        <td id='divide'>/</td>
+        <td id='multiply'>x</td>
+      </tr>
+      <tr>
+        <td id='seven'>7</td>
+        <td id='eight'>8</td>
+        <td id='nine'>9</td>
+        <td id='subtract'>-</td>
+      </tr>
+      <tr>
+        <td id='four'>4</td>
+        <td id='five'>5</td>
+        <td id='six'>6</td>
+        <td id='add'>+</td>
+      </tr>
+      <tr>
+        <td id='one'>1</td>
+        <td id='two'>2</td>
+        <td id='three'>3</td>
+        <td id='equals' rowSpan={2}>=</td>
+      </tr>
+      <tr>
+        <td id='zero' colSpan={2}>0</td>
+        <td id='decimal'>.</td>
+      </tr>
+    </tbody>
+  </>
 
 };
 

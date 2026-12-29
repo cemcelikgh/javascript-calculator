@@ -4,13 +4,19 @@
   box-sizing: border-box;
 }
 
+html {
+  height: 100%;
+}
+
 body {
+  height: 100%;
+  padding-top: max(calc(50vh - 196px), 0px);
   background-color: #3366cc;
 }
 
 #calculator {
   width: 266px;
   height: 392px;
-  margin: max(calc(50vh - 196px), 0px) auto 0;
+  margin: 0 auto;
   background-color: black;
 }

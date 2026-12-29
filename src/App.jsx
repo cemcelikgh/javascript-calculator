@@ -1,7 +1,7 @@
-import './App.css';
+import { useState } from 'react';
 import TableHead from './components/TableHead';
 import TableBody from './components/TableBody';
-import { useState } from 'react';
+import './App.css';
 
 function App() {
 
