@@ -1,15 +1,13 @@
 {
   "files": {
-    "main.css": "/javascript-calculator/static/css/main.f61f1948.css",
-    "main.js": "/javascript-calculator/static/js/main.78e1bc5e.js",
-    "static/media/ShareTechMono-Regular.ttf": "/javascript-calculator/static/media/ShareTechMono-Regular.d753b5dc50d171ecc94b.ttf",
-    "static/media/digital-7.ttf": "/javascript-calculator/static/media/digital-7.79c8511a32aab83743b7.ttf",
+    "main.css": "/javascript-calculator/static/css/main.ad514640.css",
+    "main.js": "/javascript-calculator/static/js/main.60957097.js",
     "index.html": "/javascript-calculator/index.html",
-    "main.f61f1948.css.map": "/javascript-calculator/static/css/main.f61f1948.css.map",
-    "main.78e1bc5e.js.map": "/javascript-calculator/static/js/main.78e1bc5e.js.map"
+    "main.ad514640.css.map": "/javascript-calculator/static/css/main.ad514640.css.map",
+    "main.60957097.js.map": "/javascript-calculator/static/js/main.60957097.js.map"
   },
   "entrypoints": [
-    "static/css/main.f61f1948.css",
-    "static/js/main.78e1bc5e.js"
+    "static/css/main.ad514640.css",
+    "static/js/main.60957097.js"
   ]
 }
